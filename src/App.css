@@ -1,0 +1,40 @@
+@config "./../tailwindcss.config.ts";
+@import "tailwindcss";
+@import "tailwindcss/preflight" @tailwind utilities;
+
+@font-face {
+  font-family: "IranYekanWeb";
+  src: url("/fonts/iranyekanwebregular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Khodkar";
+  src: url("/fonts/Shekari.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@layer components {
+  .header-title {
+    @apply mx-auto text-5xl text-blue-900 mb-2 pb-2 text-right max-w-5xl;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  font-family: "IranYekanWeb";
+  background-color: var(--text-color);
+  background-color: var(--bg-color);
+  scroll-behavior: smooth;
+  min-height: 100vh;
+}
+
+#root {
+  --bg-color: #fcfcfc;
+  --text-color: oklch(27.9% 0.041 260.031);
+}
